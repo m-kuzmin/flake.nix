@@ -1,6 +1,7 @@
 # Extra user packages to make the desktop experience better
 {pkgs, ...}: {
   packages = with pkgs; [
+    borgbackup
     btop
     chromium
     ghostty
