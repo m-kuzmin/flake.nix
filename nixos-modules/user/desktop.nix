@@ -6,6 +6,7 @@
     chromium
     ghostty
     gnome-disk-utility
+    gnucash
     gthumb
     kdePackages.kleopatra
     keepassxc
