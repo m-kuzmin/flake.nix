@@ -1,19 +1,19 @@
 # Extra user packages to make the desktop experience better
 {pkgs, ...}: {
   packages = with pkgs; [
-    seahorse
+    btop
+    chromium
+    ghostty
     gnome-disk-utility
     gthumb
-    vlc
-    mpv
     libreoffice
     librewolf
-    chromium
+    mpv
     obsidian
-    ghostty
-    trash-cli
-    btop
-    parallel-disk-usage
     p7zip
+    parallel-disk-usage
+    seahorse
+    trash-cli
+    vlc
   ];
 }
