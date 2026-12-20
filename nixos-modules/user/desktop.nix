@@ -8,6 +8,7 @@
     gnome-disk-utility
     gthumb
     kdePackages.kleopatra
+    keepassxc
     libreoffice
     librewolf
     mpv
