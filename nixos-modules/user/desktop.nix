@@ -6,6 +6,7 @@
     ghostty
     gnome-disk-utility
     gthumb
+    kdePackages.kleopatra
     libreoffice
     librewolf
     mpv
@@ -13,6 +14,7 @@
     p7zip
     parallel-disk-usage
     seahorse
+    thunderbird
     trash-cli
     vlc
   ];
