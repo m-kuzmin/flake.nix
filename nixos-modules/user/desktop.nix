@@ -16,6 +16,7 @@
     obsidian
     p7zip
     parallel-disk-usage
+    remmina
     seahorse
     thunderbird
     trash-cli
